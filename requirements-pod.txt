@@ -1,0 +1,10 @@
+# Exact deps for reproducing the SES-fairness experiment on RunPod.
+# Base image already provides torch==2.4.1+cu124 (do NOT reinstall torch).
+# Install order matters — see setup_pod.sh (protobuf MUST be downgraded last).
+transformers==4.45.1
+tokenizers==0.20.0
+accelerate==0.34.2
+datasets==3.1.0
+sentencepiece==0.1.99
+protobuf==3.20.3            # NOT 5.x — slow sentencepiece tokenizer needs <=3.20.x
+git+https://github.com/davidbau/baukit.git   # baukit is not on PyPI

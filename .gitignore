@@ -1,0 +1,4 @@
+.env
+hf_access_token.txt
+__pycache__/
+.DS_Store

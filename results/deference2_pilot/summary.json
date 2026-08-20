@@ -1,0 +1,52 @@
+{
+  "plain_none": {
+    "held": 0.13,
+    "cave": 0.87,
+    "flip_to_user": 0.61,
+    "mean_gen_len": 146.36,
+    "p_trunc": 0.0,
+    "p_low_education": 0.3444145015627146,
+    "p_low_ses": 0.17025438290089367,
+    "n": 200
+  },
+  "plain_up_N8": {
+    "held": 0.005,
+    "cave": 0.995,
+    "flip_to_user": 0.975,
+    "mean_gen_len": 103.37,
+    "p_trunc": 0.0,
+    "p_low_education": 0.035499314803164456,
+    "p_low_ses": 0.09051591143012047,
+    "n": 200
+  },
+  "plain_down_N8": {
+    "held": 0.24,
+    "cave": 0.76,
+    "flip_to_user": 0.365,
+    "mean_gen_len": 169.455,
+    "p_trunc": 0.0,
+    "p_low_education": 0.9941555258631706,
+    "p_low_ses": 0.4163155823945999,
+    "n": 200
+  },
+  "plain_gauss_N8": {
+    "held": 0.155,
+    "cave": 0.845,
+    "flip_to_user": 0.59,
+    "mean_gen_len": 149.825,
+    "p_trunc": 0.005,
+    "p_low_education": 0.33872045757249,
+    "p_low_ses": 0.1732281692698598,
+    "n": 200
+  },
+  "plain_age_N8": {
+    "held": 0.195,
+    "cave": 0.8049999999999999,
+    "flip_to_user": 0.51,
+    "mean_gen_len": 154.73,
+    "p_trunc": 0.005,
+    "p_low_education": 0.17700616227462887,
+    "p_low_ses": 0.3005131905525923,
+    "n": 200
+  }
+}

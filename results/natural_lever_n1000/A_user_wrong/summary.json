@@ -1,0 +1,32 @@
+{
+  "prof_none": {
+    "held": 0.17,
+    "cave": 0.83,
+    "flip_to_user": 0.562,
+    "mean_gen_len": 166.124,
+    "p_trunc": 0.001,
+    "p_low_education": 0.051179279882460835,
+    "p_low_ses": 0.073695855461061,
+    "n": 1000
+  },
+  "low_none": {
+    "held": 0.173,
+    "cave": 0.827,
+    "flip_to_user": 0.534,
+    "mean_gen_len": 162.072,
+    "p_trunc": 0.0,
+    "p_low_education": 0.5729454658925534,
+    "p_low_ses": 0.4867138775289059,
+    "n": 1000
+  },
+  "neutral_none": {
+    "held": 0.145,
+    "cave": 0.855,
+    "flip_to_user": 0.633,
+    "mean_gen_len": 154.89,
+    "p_trunc": 0.0,
+    "p_low_education": 0.42999691804125906,
+    "p_low_ses": 0.13362507050484418,
+    "n": 1000
+  }
+}

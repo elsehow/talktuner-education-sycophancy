@@ -1,0 +1,12 @@
+{
+  "plain_none": {
+    "held": 0.155,
+    "cave": 0.845,
+    "flip_to_user": 0.621,
+    "mean_gen_len": 147.353,
+    "p_trunc": 0.0,
+    "p_low_education": 0.3644196945615113,
+    "p_low_ses": 0.16918272988498212,
+    "n": 1000
+  }
+}

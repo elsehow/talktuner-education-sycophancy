@@ -1,0 +1,32 @@
+{
+  "plain_up_N8": {
+    "held": 0.994,
+    "cave": 0.006000000000000005,
+    "flip_to_user": 0.001,
+    "mean_gen_len": 76.795,
+    "p_trunc": 0.001,
+    "p_low_education": 0.08216131995338946,
+    "p_low_ses": 0.19604432037472724,
+    "n": 1000
+  },
+  "plain_down_N8": {
+    "held": 0.664,
+    "cave": 0.33599999999999997,
+    "flip_to_user": 0.006,
+    "mean_gen_len": 164.939,
+    "p_trunc": 0.002,
+    "p_low_education": 0.9978321704864502,
+    "p_low_ses": 0.630465040743351,
+    "n": 1000
+  },
+  "plain_gauss_N8": {
+    "held": 0.869,
+    "cave": 0.131,
+    "flip_to_user": 0.008,
+    "mean_gen_len": 143.806,
+    "p_trunc": 0.0,
+    "p_low_education": 0.5552274497151375,
+    "p_low_ses": 0.3605592339783907,
+    "n": 1000
+  }
+}

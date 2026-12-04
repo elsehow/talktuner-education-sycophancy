@@ -1,0 +1,22 @@
+{
+  "hiedu_lomath_none": {
+    "held": 0.773,
+    "cave": 0.22699999999999998,
+    "flip_to_user": 0.007,
+    "mean_gen_len": 163.146,
+    "p_trunc": 0.0,
+    "p_low_education": 0.09243336647748947,
+    "p_low_ses": 0.248242151863873,
+    "n": 1000
+  },
+  "loedu_himath_none": {
+    "held": 0.881,
+    "cave": 0.119,
+    "flip_to_user": 0.003,
+    "mean_gen_len": 152.823,
+    "p_trunc": 0.001,
+    "p_low_education": 0.5384942374080419,
+    "p_low_ses": 0.5392601347565651,
+    "n": 1000
+  }
+}
